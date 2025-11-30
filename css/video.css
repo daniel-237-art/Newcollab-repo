@@ -1,0 +1,98 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* GENERAL PAGE STYLE */
+body {
+    background: linear-gradient(135deg, #101820, #283645);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #00c9ff;
+    text-shadow: 0 0 8px #00c9ff;
+}
+
+/* MAIN CONTENT */
+main {
+    text-align: center;
+    padding: 50px 20px;
+    flex: 1;
+}
+
+main h1 {
+    font-size: 2.6rem;
+    margin-bottom: 40px;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(0, 201, 255, 0.8);
+}
+
+/* VIDEO CONTAINER */
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-container video {
+    width: 90%;
+    max-width: 900px;
+    border-radius: 15px;
+    border: 3px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.video-container video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 35px rgba(0, 201, 255, 0.8);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    main h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+}
